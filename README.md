@@ -11,7 +11,7 @@
 
 | 프로젝트 | 무엇을 했나 | 성과 | 스택 |
 | :--- | :--- | :--- | :--- |
-| 🏆 **[KW 해커톤 운영 플랫폼](https://github.com/noeyeas/hackathon-platform)**<br/>[kw-hackathon.co.kr](https://www.kw-hackathon.co.kr) | 직접 주최한 해커톤의 신청 · 팀 편성 · 제출 · 심사 · 결과 공개를 한 서비스로 통합 | **145명 · 40팀** 참가<br/>가입 113명 · 주민투표 2,112표 | Next.js · Supabase · Vercel |
+| 🏆 **[KW 해커톤 운영 플랫폼](https://github.com/noeyeas/hackathon-platform)**<br/>[kw-hackathon.co.kr](https://www.kw-hackathon.co.kr) | 직접 주최한 해커톤의 신청 · 팀 편성 · 제출 · 심사 · 결과 공개를 한 서비스로 통합 | **145명 · 40팀** 참가<br/>가입 113명 · 팀 상호평가 1,141건 | Next.js · Supabase · Vercel |
 | 📦 **[하성 복지물품 대여 키오스크](https://github.com/noeyeas/hasung-welfare-kiosk)**<br/>[Live Demo](https://noeyeas.github.io/hasung-welfare-kiosk/) | 수기 대여 장부를 학생회실 태블릿 키오스크(PWA)로 전환 | 이용 **494건 · 88명**<br/>(2026.06 ~ 11.21) | Vanilla JS · PWA · Apps Script |
 | 🎓 **[인융대 오픈카톡방 인증](https://github.com/noeyeas/aiconv_2026)**<br/>[Live](https://noeyeas.github.io/aiconv_2026/) | 학생증 QR + 신분증 OCR로 신입생 오픈카톡방 입장을 자동 검증 | 서버 없이 브라우저에서만 처리 | jsQR · Tesseract.js |
 | 🌙 **[인융대의 밤 입장 체크](https://github.com/noeyeas/inbam-checkin)** | 도서관 QR로 소속 · 학생회비 납부 · 중복 수령을 판정하는 행사 입장 시스템 | 2026.12.01 행사 운영용 | HTML · Apps Script |
