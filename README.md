@@ -41,4 +41,4 @@
 | 2026 | 광운대학교 인공지능융합대학 제3대 학생회 「하성」 학생회장 🌊🌟 |
 | 2025.09 ~ | 주식회사 모리 |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2544,100:617dff&height=100&section=footer" width="100%" />
+<img src="./footer-night-waves.svg" width="100%" alt="별이 반짝이는 밤바다 파도" />
